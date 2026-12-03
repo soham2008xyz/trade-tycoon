@@ -26,7 +26,7 @@
     "concurrently": "^10.0.6",
     "expo-router": "~58.0.33",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "markdownlint-cli": "^0.50.1",
     "patch-package": "^8.0.1",
     "prettier": "^3.10.1",
