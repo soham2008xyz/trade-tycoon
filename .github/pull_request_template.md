@@ -55,14 +55,15 @@ Related: <!-- optional, e.g. #275 (game-over screen), #269 -->
 - [ ] `npm run format`
 - [ ] `npm run build --workspace=apps/server` (entry points / wiring only)
 
-<!-- Per-workspace commands, from AGENTS.md section 8:
+<!-- Per-workspace commands, from AGENTS.md "Verification":
 
      npm test --workspace=packages/game-logic   # rules / reducer
      npm test --workspace=apps/server           # routes, RoomManager
      npm test --workspace=apps/client           # gating predicates
 
      If you touched REST or SSE shapes, the 409 rejection contract, resume
-     behaviour, or RoomStore, note it below — see AGENTS.md section 5.
+     behaviour, or RoomStore, note it below — see AGENTS.md
+     "Contracts that span workspaces".
 -->
 
 ## Merge Danger
