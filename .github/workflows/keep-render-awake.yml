@@ -28,7 +28,7 @@ concurrency:
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - name: Ping /api/health
         # --max-time covers a cold start if the server did fall asleep;
